@@ -261,6 +261,7 @@ const settingsFor = (l: Locale) => ({
         notConnectedTitle: t('Not connected title'), notConnectedText: tt('Not connected text ({email} = address)'),
         sentTitle: t('Sent title'), sentText: tt('Sent text'), failTitle: t('Failed title'), failText: tt('Failed text ({email} = address)'),
       }, { label: 'Enquiry form' }),
+      contact: fields.object({ address: t('“Address”'), email: t('“Email”'), phone: t('“Phone”') }, { label: 'Contact labels' }),
       notFound: fields.object({ title: t('Heading'), text: tt('Text'), home: t('Button') }, { label: 'Page not found' }),
     },
   }),
@@ -289,6 +290,12 @@ export default config({
       schema: {
         email: t('Enquiry email address'),
         emailPlaceholder: fields.checkbox({ label: 'Email is a placeholder', description: 'Shows a “Placeholder” tag next to the address.', defaultValue: true }),
+        phone: t('Phone number', 'Shown as written, e.g. +93 202213044.'),
+        address: fields.object({
+          street: t('Street / area', 'e.g. Alkozai Ansary Square, Shahre Now'),
+          city: t('City'),
+          country: t('Country'),
+        }, { label: 'Office address (shown in every language)' }),
         formEndpoint: t('Form handler URL', 'Where the enquiry form sends submissions (e.g. a Formspree URL). Leave empty until connected.'),
       },
     }),

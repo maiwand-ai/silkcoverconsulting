@@ -1,5 +1,11 @@
 {
-  "email": "enquiries@silkcover.example",
-  "emailPlaceholder": true,
+  "email": "info@silkcover.org",
+  "emailPlaceholder": false,
+  "phone": "+93 202213044",
+  "address": {
+    "street": "Alkozai Ansary Square, Shahre Now",
+    "city": "Kabul",
+    "country": "Afghanistan"
+  },
   "formEndpoint": ""
 }

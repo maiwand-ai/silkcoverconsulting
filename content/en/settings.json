@@ -28,7 +28,7 @@
     "pages": "Pages",
     "expertise": "Expertise",
     "contact": "Contact",
-    "offices": "Office locations will be listed once confirmed.",
+    "offices": "",
     "legal": [
       {
         "label": "Privacy policy",
@@ -81,5 +81,10 @@
     "title": "This page could not be found",
     "text": "The link may be out of date, or the address may have a typing error.",
     "home": "Go to the homepage"
+  },
+  "contact": {
+    "address": "Address",
+    "email": "Email",
+    "phone": "Phone"
   }
 }

@@ -28,7 +28,14 @@ const ogImage = new URL('/og.png', Astro.site);
 
 // Cross-document page transition: the new page opens through the SilkCover arch.
 const vtCss = `@keyframes vt-arch{from{clip-path:${archPolygon(50, 100, 0.01, 0)}}to{clip-path:${archPolygon(50, 100, 150, 95)}}}`;
-const orgLd = { '@context': 'https://schema.org', '@type': 'Organization', name: S.siteName, url: Astro.site?.toString(), description: S.description };
+const G = site.global;
+const orgLd = {
+  '@context': 'https://schema.org', '@type': 'Organization', name: S.siteName, url: Astro.site?.toString(), description: S.description,
+  logo: new URL('/brand/logo.png', Astro.site).toString(),
+  ...(G.emailPlaceholder ? {} : { email: G.email }),
+  ...(G.phone ? { telephone: G.phone } : {}),
+  ...(G.address?.street ? { address: { '@type': 'PostalAddress', streetAddress: G.address.street, addressLocality: G.address.city, addressCountry: G.address.country } } : {}),
+};
 ---
 <!doctype html>
 <html lang={site.info.lang} dir={site.info.dir}>
