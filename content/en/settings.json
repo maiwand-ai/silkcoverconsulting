@@ -86,5 +86,31 @@
     "address": "Address",
     "email": "Email",
     "phone": "Phone"
+  },
+  "profiles": {
+    "button": "Company profile",
+    "title": "Download our company profile",
+    "intro": "Choose the version that suits your purpose. All three are PDF files in English.",
+    "download": "Download PDF",
+    "items": [
+      {
+        "title": "At a glance",
+        "pages": "3 pages",
+        "audience": "For a first introduction: new clients, officials and partners meeting us for the first time.",
+        "file": "/profiles/SilkCover-Company-Profile-3-Pages.pdf"
+      },
+      {
+        "title": "Partner overview",
+        "pages": "5 pages",
+        "audience": "For development partners, donors and organisations considering working with us.",
+        "file": "/profiles/SilkCover-Company-Profile-5-Pages.pdf"
+      },
+      {
+        "title": "Full company profile",
+        "pages": "16 pages",
+        "audience": "For procurement, tenders and due diligence: every practice area, our method and our standards.",
+        "file": "/profiles/SilkCover-Company-Profile.pdf"
+      }
+    ]
   }
 }

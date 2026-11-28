@@ -32,6 +32,7 @@ const arch = archPath(150, 400, 150, 400 - ARCH_RISE * 150);
         <p class="c-email" dir="ltr"><a href={`mailto:${site.global.email}`}>{site.global.email}</a></p>
         {site.global.emailPlaceholder && <span class="sample-tag">{S.tags.placeholder}</span>}
         <button class="c-copy" type="button" data-copy={site.global.email} data-copied={v.write.copied} data-fail={v.write.copyFail}>{v.write.copy}</button>
+        {S.profiles && <button class="btn btn--ghost c-profile" type="button" data-profiles><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M7 3h7l5 5v13H7z M14 3v5h5 M10 13h6 M10 17h6" /></svg>{S.profiles.button}</button>}
         {site.global.phone && (
           <p class="c-phone"><span class="c-label">{S.contact.phone}</span> <a href={`tel:${site.global.phone.replace(/\s+/g, '')}`} dir="ltr">{site.global.phone}</a></p>
         )}
@@ -88,6 +89,8 @@ const arch = archPath(150, 400, 150, 400 - ARCH_RISE * 150);
   .c-label { font-family: var(--font-body); font-size: 0.72rem; font-weight: 600; letter-spacing: var(--tracking-caps); text-transform: uppercase; color: var(--brass-ink); margin-inline-end: 8px; }
   .c-address { font-style: normal; font-family: 'Marcellus', Georgia, serif; font-size: var(--step-1); line-height: 1.45; }
   :global([dir='rtl']) .c-address { text-align: right; }
+  .c-profile { order: 99; margin-top: 14px; gap: 0.5em; min-height: 44px; font-size: 0.85rem; }
+  .c-profile svg { width: 1.1em; height: 1.1em; }
   .c-copy { background: none; border: 0; padding: 0; font-size: 0.88rem; font-weight: 600; color: var(--turquoise-ink); cursor: pointer; text-decoration: underline; text-underline-offset: 4px; }
   .c-steps { list-style: none; display: grid; gap: 18px; }
   .c-steps li { display: grid; grid-template-columns: 40px 1fr; gap: 14px; align-items: start; }

@@ -262,6 +262,18 @@ const settingsFor = (l: Locale) => ({
         sentTitle: t('Sent title'), sentText: tt('Sent text'), failTitle: t('Failed title'), failText: tt('Failed text ({email} = address)'),
       }, { label: 'Enquiry form' }),
       contact: fields.object({ address: t('“Address”'), email: t('“Email”'), phone: t('“Phone”') }, { label: 'Contact labels' }),
+      profiles: fields.object({
+        button: t('Button text', 'Shown in the header, menu, footer and Contact page.'),
+        title: t('Pop-up heading'),
+        intro: tt('Pop-up introduction'),
+        download: t('Download button'),
+        items: fields.array(fields.object({
+          title: t('Title'),
+          pages: t('Length (e.g. 3 pages)'),
+          audience: tt('Who it is for'),
+          file: t('PDF file', 'Path of the PDF in public/profiles, e.g. /profiles/SilkCover-Company-Profile-3-Pages.pdf'),
+        }), { label: 'Profiles', itemLabel: (p) => p.fields.title.value || 'Profile' }),
+      }, { label: 'Company profile downloads' }),
       notFound: fields.object({ title: t('Heading'), text: tt('Text'), home: t('Button') }, { label: 'Page not found' }),
     },
   }),

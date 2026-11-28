@@ -5,6 +5,7 @@ import MenuOverlay from '../components/MenuOverlay.astro';
 import Footer from '../components/Footer.astro';
 import EnquiryDialog from '../components/EnquiryDialog.astro';
 import Intro from '../components/Intro.astro';
+import ProfileDialog from '../components/ProfileDialog.astro';
 import { archPolygon } from '../lib/geometry';
 import type { Site, Page } from '../lib/content';
 
@@ -83,6 +84,7 @@ const orgLd = {
   </main>
   <Footer site={site} />
   <EnquiryDialog site={site} />
+  <ProfileDialog site={site} />
 
   <script>
     // Scroll reveals

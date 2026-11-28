@@ -37,6 +37,7 @@ const expertisePath = site.templatePath('expertise');
         {G.phone && (<><dt>{S.contact.phone}</dt><dd dir="ltr"><a href={`tel:${G.phone.replace(/\s+/g, '')}`}>{G.phone}</a></dd></>)}
       </dl>
       <button class="btn btn--ghost footer__btn" type="button" data-enquire>{S.common.makeEnquiry}</button>
+      {S.profiles && <button class="text-link footer__profile" type="button" data-profiles>{S.profiles.button}</button>}
     </div>
   </div>
   <div class="container footer__base">
@@ -64,6 +65,7 @@ const expertisePath = site.templatePath('expertise');
   .footer__contact dd { margin: 0; line-height: 1.5; word-break: break-word; }
   :global([dir='rtl']) .footer__contact dd { text-align: right; }
   .footer__btn { margin-top: 20px; }
+  .footer__profile { display: flex; margin-top: 18px; color: var(--turquoise); }
   .footer__base { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px 28px; margin-top: 72px; padding-top: 24px; border-top: 1px solid var(--line-dark); font-size: 0.85rem; }
   .footer__legal { list-style: none; display: flex; gap: 18px; margin-inline-end: auto; }
   @media (max-width: 900px) { .footer__grid { grid-template-columns: 1fr 1fr; } .footer__brand { grid-column: 1 / -1; } }
